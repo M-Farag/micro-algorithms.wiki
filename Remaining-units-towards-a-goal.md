@@ -8,7 +8,7 @@
 - Afloat number representing the remaining units towards your end goal.
 
 ##### Idea:
-- This tiny algorithm is built on top of the algebraic fact of simple inequities.
+- This tiny algorithm is built on top of the algebraic fact of simple inequalities.
 ** Mathematical formula:**
 ```
 aimed_amount: G
